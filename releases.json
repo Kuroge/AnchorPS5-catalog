@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29T13:20:13+00:00",
+ "generatedAt": "2026-11-29T21:44:30+00:00",
  "repos": {
   "alex-free/wolf4sdl-ps5": [
    {
@@ -11065,6 +11065,220 @@
   ],
   "phantomptr/ps5upload": [
    {
+    "tag_name": "v13.0.7",
+    "name": "v13.0.7",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-11-29T18:38:55Z",
+    "html_url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.0.7",
+    "assets": [
+     {
+      "name": "altstore.json",
+      "size": 39115,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/altstore.json",
+      "digest": "sha256:164b229a23b365dc48d11477fd06de46b572c51675ac01d2eb4746f98241f4ec"
+     },
+     {
+      "name": "latest.json",
+      "size": 12588,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/latest.json",
+      "digest": "sha256:de2c68e591f8b5634680bc56436604fae78e10f8a72e7927a24d283c44e039ab"
+     },
+     {
+      "name": "LICENSE",
+      "size": 35149,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/LICENSE",
+      "digest": "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+     },
+     {
+      "name": "PS5Upload-13.0.7-android-armv7.apk",
+      "size": 115142580,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-android-armv7.apk",
+      "digest": "sha256:50fdf08649e20e05b26c403a612764b05573f8e612d259342092d3c72b24d7aa"
+     },
+     {
+      "name": "PS5Upload-13.0.7-android.apk",
+      "size": 138219442,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-android.apk",
+      "digest": "sha256:1b4d9aa06f747e10914ab1bda6ae6463ba3342c4b1dbe9ab582d5964808eadbe"
+     },
+     {
+      "name": "PS5Upload-13.0.7-ios-unsigned.ipa",
+      "size": 71448860,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-ios-unsigned.ipa",
+      "digest": "sha256:2ec4d4479767a6352b75c881d22b4eeb209735c6f71a038da84a0d5117275012"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-arm64.AppImage",
+      "size": 240646664,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-arm64.AppImage",
+      "digest": "sha256:eed62376c105da56f9fef33df05fc55aff9aafb1575ec1690269432f7d9a24b1"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-arm64.deb",
+      "size": 94615788,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-arm64.deb",
+      "digest": "sha256:6e846a8da8004ed221646ce140229ecf89a08de066b47bf5a114b6b9055b353c"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-arm64.rpm",
+      "size": 94620972,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-arm64.rpm",
+      "digest": "sha256:12bcf741a599274ad6f3700998c5969ecd726323ed5a6c3cddbc4c6b236f41be"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-arm64.zip",
+      "size": 239744577,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-arm64.zip",
+      "digest": "sha256:b4ea2252cd2f62e60c315eb041b964f42618eda1c64960cfee58a589c257831e"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-x64.AppImage",
+      "size": 247871992,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-x64.AppImage",
+      "digest": "sha256:dcceb957db46d0e59aa9525f9f2d7c450e8b45f2a3b4a926439e192434e71d37"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-x64.deb",
+      "size": 92823708,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-x64.deb",
+      "digest": "sha256:5756a454c0e157ad6b4e3d68d345d6db9205e4c96fc855d208b0aaf726114c39"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-x64.rpm",
+      "size": 92829369,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-x64.rpm",
+      "digest": "sha256:47836fd5f5a00aa34e2231a6687e4f3d91c132dd563c9b203fa0f94bef3e956c"
+     },
+     {
+      "name": "PS5Upload-13.0.7-linux-x64.zip",
+      "size": 246892072,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-linux-x64.zip",
+      "digest": "sha256:b16c96446b3d69f14a69f688b8a20604b3ef22ccd1095a77920c38580812127a"
+     },
+     {
+      "name": "PS5Upload-13.0.7-mac-arm64.dmg",
+      "size": 83442493,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-mac-arm64.dmg",
+      "digest": "sha256:4cfbd20cc09bd856f96a65c70e6c08d5176f360b1ea57a777de5103eea6feaa3"
+     },
+     {
+      "name": "PS5Upload-13.0.7-mac-x64.dmg",
+      "size": 85420583,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-mac-x64.dmg",
+      "digest": "sha256:e75b1e12ed595b8253ac18f95fc4e1e606e584fae250717d3babe050abae90f3"
+     },
+     {
+      "name": "PS5Upload-13.0.7-win-arm64-setup.exe",
+      "size": 62557606,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-win-arm64-setup.exe",
+      "digest": "sha256:e7c64e754e8e86027d7994da00cadbedcb61e32d05239fe3be37d5536cd59596"
+     },
+     {
+      "name": "PS5Upload-13.0.7-win-arm64.zip",
+      "size": 79636843,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-win-arm64.zip",
+      "digest": "sha256:13efeb39bf9250f49ff9e1a044d3f901fb81469552f7065bee3d71f854c2333f"
+     },
+     {
+      "name": "PS5Upload-13.0.7-win-x64-setup.exe",
+      "size": 65939147,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-win-x64-setup.exe",
+      "digest": "sha256:a6e45067faf2b721761aed9be1ab9b24e139354f6680286eea56fc128c1f2c73"
+     },
+     {
+      "name": "PS5Upload-13.0.7-win-x64.zip",
+      "size": 88781439,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-13.0.7-win-x64.zip",
+      "digest": "sha256:609d2a5ddac98b7be3050ed13eb148bf0468dd2998eb1db8f426c512fd117650"
+     },
+     {
+      "name": "ps5upload-13.0.7.elf",
+      "size": 13173216,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-13.0.7.elf",
+      "digest": "sha256:1eca5d7702141d6ea7d3d80626cdd30fd1fdc420a651e9491335b6a841eaf5f6"
+     },
+     {
+      "name": "ps5upload-engine-13.0.7-linux-arm64",
+      "size": 144866984,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-engine-13.0.7-linux-arm64",
+      "digest": "sha256:ccd8ec6b0ca824550fff77a8917e32a9061545dc7e5f8ff1647a38d66846d5fd"
+     },
+     {
+      "name": "ps5upload-engine-13.0.7-linux-x64",
+      "size": 151304544,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-engine-13.0.7-linux-x64",
+      "digest": "sha256:bd48158ec5bbb3b28b7bf5cf293f8e88d84ab336f884a29ebf8ce49b35341abd"
+     },
+     {
+      "name": "ps5upload-engine-13.0.7-macos-arm64",
+      "size": 136395648,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-engine-13.0.7-macos-arm64",
+      "digest": "sha256:70af8574acd37771553464f86c19f5542ae42590e0b5c09b65a6c5f8b36bf008"
+     },
+     {
+      "name": "ps5upload-engine-13.0.7-macos-x64",
+      "size": 141525448,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-engine-13.0.7-macos-x64",
+      "digest": "sha256:307183e65355c78a919dcd6c3987818e134836af95b76853fb3e2a1832a79799"
+     },
+     {
+      "name": "ps5upload-engine-13.0.7-windows-arm64.exe",
+      "size": 120957952,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-engine-13.0.7-windows-arm64.exe",
+      "digest": "sha256:e49cf131a94a6fc10f9963ca26c37f6d19e5a65fc68837682766268c0a522943"
+     },
+     {
+      "name": "ps5upload-engine-13.0.7-windows-x64.exe",
+      "size": 135664128,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-engine-13.0.7-windows-x64.exe",
+      "digest": "sha256:aa3963357c3c798facb39623d71e17a3c89f90e890b983e5c5b4d5431c772978"
+     },
+     {
+      "name": "PS5Upload-Play-FAKE99261-13.0.7.zip",
+      "size": 17694721,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/PS5Upload-Play-FAKE99261-13.0.7.zip",
+      "digest": "sha256:45d50c4039152b48969ea56c1aaf5f836833c9a4be57de327ed4dedd3b052a37"
+     },
+     {
+      "name": "ps5upload-unrar-13.0.7-linux-arm64",
+      "size": 919192,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-unrar-13.0.7-linux-arm64",
+      "digest": "sha256:cf9fff81ba6bf64d5cc2a72a1a59df42cc0cf36e4379cd0486ac9191ead81339"
+     },
+     {
+      "name": "ps5upload-unrar-13.0.7-linux-x64",
+      "size": 999872,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-unrar-13.0.7-linux-x64",
+      "digest": "sha256:cf121690af7d3754920bbcf19b0548e6fc8b0720d34cf4e1b4a063645d0f64e5"
+     },
+     {
+      "name": "ps5upload-unrar-13.0.7-macos-arm64",
+      "size": 845392,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-unrar-13.0.7-macos-arm64",
+      "digest": "sha256:4542a1f7c84b89595068a969aa64faafc2c80f1dbd288fd4b5f9063d178b0589"
+     },
+     {
+      "name": "ps5upload-unrar-13.0.7-macos-x64",
+      "size": 843912,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-unrar-13.0.7-macos-x64",
+      "digest": "sha256:cf061303d712f17f967325941899204d493d48617da70fb06082dff861f7f4ea"
+     },
+     {
+      "name": "ps5upload-unrar-13.0.7-windows-arm64.exe",
+      "size": 603136,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-unrar-13.0.7-windows-arm64.exe",
+      "digest": "sha256:d653e650e8c21eb2800889ed2286a36237ae40924ec9cd81b40fe1b34d99b381"
+     },
+     {
+      "name": "ps5upload-unrar-13.0.7-windows-x64.exe",
+      "size": 646144,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.0.7/ps5upload-unrar-13.0.7-windows-x64.exe",
+      "digest": "sha256:b44c1bc519f8e6865b75dda22c5806d6f51aefd9124f909ceb4255319fd5552c"
+     }
+    ]
+   },
+   {
     "tag_name": "v13.0.6",
     "name": "v13.0.6",
     "draft": false,
@@ -15057,214 +15271,6 @@
       "digest": "sha256:d6dd39a26ae9b176a5144e2ee2f54fdc375257fef0f8a8fc9b9c83d29342b505"
      }
     ]
-   },
-   {
-    "tag_name": "v12.6.34",
-    "name": "v12.6.34",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-11-26T23:14:23Z",
-    "html_url": "https://github.com/phantomptr/ps5upload/releases/tag/v12.6.34",
-    "assets": [
-     {
-      "name": "altstore.json",
-      "size": 20889,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/altstore.json",
-      "digest": "sha256:f6b84edf8709e109fe52ac14f460264f72a571e197b22be0a65cbcadf86c387d"
-     },
-     {
-      "name": "latest.json",
-      "size": 5249,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/latest.json",
-      "digest": "sha256:5b0d58900b6d39d0771378beb9bfb05fb3a131cb6e1174702840ce3fd3df6541"
-     },
-     {
-      "name": "LICENSE",
-      "size": 35149,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/LICENSE",
-      "digest": "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-     },
-     {
-      "name": "PS5Upload-12.6.34-android-armv7.apk",
-      "size": 90955700,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-android-armv7.apk",
-      "digest": "sha256:931059b4ca7587d3009dff2665f41c0ffd754d423fe1a97b3ccc13d41a18215b"
-     },
-     {
-      "name": "PS5Upload-12.6.34-android.apk",
-      "size": 112725938,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-android.apk",
-      "digest": "sha256:bcf1fba94814c251691aff0cfdf22e8fdb8fe7c7177f3e872651f53cbc398fac"
-     },
-     {
-      "name": "PS5Upload-12.6.34-ios-unsigned.ipa",
-      "size": 55776385,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-ios-unsigned.ipa",
-      "digest": "sha256:ed42cb90f5ae6f1cdb636507b0c44eac37899dafacef833139914665429bc9ab"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-arm64.AppImage",
-      "size": 218425864,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-arm64.AppImage",
-      "digest": "sha256:5a599bbb44b7527c17b80bcb4899d9f3a6585ae1904af1725710714f937c750c"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-arm64.deb",
-      "size": 71999730,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-arm64.deb",
-      "digest": "sha256:dceb098e716a62b898c483f2f16e831694928450868d4a3aa082f33e7a69488f"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-arm64.rpm",
-      "size": 72004667,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-arm64.rpm",
-      "digest": "sha256:f0badd9c68baf906c9f03c74b7dbd8c9705e0175723f888c078fc64ef65e7358"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-arm64.zip",
-      "size": 217559249,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-arm64.zip",
-      "digest": "sha256:806a7aab4d376e89cc37197ce36ede7a82f194b317569e7721e41df8be0728e1"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-x64.AppImage",
-      "size": 225683960,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-x64.AppImage",
-      "digest": "sha256:7613d81b00bce0b5a75feb38158b6e9674ea1e11ea66bedb745f547079e71e98"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-x64.deb",
-      "size": 70260728,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-x64.deb",
-      "digest": "sha256:cb40f8c250c1d4ee43157e3649a0cc6129b57f7a9eb33e7061dda65d61dfcbaf"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-x64.rpm",
-      "size": 70265230,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-x64.rpm",
-      "digest": "sha256:d62e39d17c85ddd7b42a07e769e673f69da0929d6d5707b0a1a636eacb976726"
-     },
-     {
-      "name": "PS5Upload-12.6.34-linux-x64.zip",
-      "size": 224727534,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-linux-x64.zip",
-      "digest": "sha256:b8b838c890e0beb63ef6f43bc0193e4ffa2a5e3b917a72cdd2cb0a9512bcbd96"
-     },
-     {
-      "name": "PS5Upload-12.6.34-mac-arm64.dmg",
-      "size": 66824400,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-mac-arm64.dmg",
-      "digest": "sha256:6d34cab7d2c508f00c6a3e37d3475581f0f5b24df5531d22e2a9721f675855fc"
-     },
-     {
-      "name": "PS5Upload-12.6.34-mac-x64.dmg",
-      "size": 68837609,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-mac-x64.dmg",
-      "digest": "sha256:2d751bd126f27ec01ba3b71beb6e836c5ee345e2b8bc7c814f466cde7575ee90"
-     },
-     {
-      "name": "PS5Upload-12.6.34-win-arm64-setup.exe",
-      "size": 36776798,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-win-arm64-setup.exe",
-      "digest": "sha256:0b2535dca22a9d86bd781f44ce331565f54104a0a8cfb21d605a752c508f3aa4"
-     },
-     {
-      "name": "PS5Upload-12.6.34-win-arm64.zip",
-      "size": 57628046,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-win-arm64.zip",
-      "digest": "sha256:04f93406586fe61fabc82bb27b2c8c70252778feea6a7f31809c1e39b23d5c33"
-     },
-     {
-      "name": "PS5Upload-12.6.34-win-x64-setup.exe",
-      "size": 44908102,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-win-x64-setup.exe",
-      "digest": "sha256:db00b8eb953dbabfeba4dedf953527cd3f34ef3782be1fb153c424c66a53cabb"
-     },
-     {
-      "name": "PS5Upload-12.6.34-win-x64.zip",
-      "size": 66190837,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/PS5Upload-12.6.34-win-x64.zip",
-      "digest": "sha256:402f781319b5b21fb629c26a1ac0f94e055b0c44fcdba5f860aa7b5b8c9d6bed"
-     },
-     {
-      "name": "ps5upload-12.6.34.elf",
-      "size": 12302816,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-12.6.34.elf",
-      "digest": "sha256:5d0761c6014f83a166070402fb58fc21bdb0014287896fa206c2945ab9c7092c"
-     },
-     {
-      "name": "ps5upload-engine-12.6.34-linux-arm64",
-      "size": 117672280,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-engine-12.6.34-linux-arm64",
-      "digest": "sha256:694cdf0d8ca90c295ef082848811af633503b6cd8aa6ebbceec5fe211d7528ce"
-     },
-     {
-      "name": "ps5upload-engine-12.6.34-linux-x64",
-      "size": 123519464,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-engine-12.6.34-linux-x64",
-      "digest": "sha256:2bce350e2019d5d403cc5970f28b4da6f36dd64eac016059371957fedccc07ce"
-     },
-     {
-      "name": "ps5upload-engine-12.6.34-macos-arm64",
-      "size": 109594464,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-engine-12.6.34-macos-arm64",
-      "digest": "sha256:107109fa1d96c232be25842ee928c16a1ac85daf1043e5e41f3e99de9bda53b4"
-     },
-     {
-      "name": "ps5upload-engine-12.6.34-macos-x64",
-      "size": 114348824,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-engine-12.6.34-macos-x64",
-      "digest": "sha256:e36c1fc38937fdb0782e3f3806a5223cd2617bb3b75b4b14257194b0c6a3e997"
-     },
-     {
-      "name": "ps5upload-engine-12.6.34-windows-arm64.exe",
-      "size": 82838528,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-engine-12.6.34-windows-arm64.exe",
-      "digest": "sha256:a870ea3bbb015b54fd68499da10888e5c7632b60f608019604fe8db1f5283ab5"
-     },
-     {
-      "name": "ps5upload-engine-12.6.34-windows-x64.exe",
-      "size": 108483072,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-engine-12.6.34-windows-x64.exe",
-      "digest": "sha256:8f29a45e0791799374df4722e03160cf0a35b7ea593840fe379a0ea68167d317"
-     },
-     {
-      "name": "ps5upload-unrar-12.6.34-linux-arm64",
-      "size": 918712,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-unrar-12.6.34-linux-arm64",
-      "digest": "sha256:15352199410abfe5b11ca53613689526fdfd54051a0da8577a724763b0ca8e79"
-     },
-     {
-      "name": "ps5upload-unrar-12.6.34-linux-x64",
-      "size": 999872,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-unrar-12.6.34-linux-x64",
-      "digest": "sha256:05fe7bf88e8190e9d29e0dc0377a6dcad66da16e13d28427d61b7f0bfcf79bec"
-     },
-     {
-      "name": "ps5upload-unrar-12.6.34-macos-arm64",
-      "size": 846112,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-unrar-12.6.34-macos-arm64",
-      "digest": "sha256:0349431077f6fe4651532c05401b5309766d933ae3205845f4017a3747fd4770"
-     },
-     {
-      "name": "ps5upload-unrar-12.6.34-macos-x64",
-      "size": 843320,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-unrar-12.6.34-macos-x64",
-      "digest": "sha256:c2598c00fd7786cfb1b3d481c80a5719281d2f1559bfead7fbe73c7ba166b4e4"
-     },
-     {
-      "name": "ps5upload-unrar-12.6.34-windows-arm64.exe",
-      "size": 603136,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-unrar-12.6.34-windows-arm64.exe",
-      "digest": "sha256:8c277f6fbba86aa441d599f98491000874193f5361d6b018f64ccba8a61eb467"
-     },
-     {
-      "name": "ps5upload-unrar-12.6.34-windows-x64.exe",
-      "size": 646144,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v12.6.34/ps5upload-unrar-12.6.34-windows-x64.exe",
-      "digest": "sha256:8e33655841a9313ccc1fb30975317128d26a76d85a8383f9c18e6746bc722695"
-     }
-    ]
    }
   ],
   "Pharaoh2k/PlayStation-Payload-Center": [
@@ -17216,6 +17222,40 @@
   ],
   "Swordpdf/PS5SX2": [
    {
+    "tag_name": "vk-285-355",
+    "name": "PS5SX2 2.62",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-11-29T13:48:48Z",
+    "html_url": "https://github.com/Swordpdf/PS5SX2/releases/tag/vk-285-355",
+    "assets": [
+     {
+      "name": "PS5SX2-vk-285-355.zip",
+      "size": 32199065,
+      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2-vk-285-355.zip",
+      "digest": "sha256:ebd1eec529c7ea2fe846c880e7f2edcd189efc22d8b1318f226a4cc047d8eab5"
+     },
+     {
+      "name": "PS5SX2Installer.elf",
+      "size": 1163520,
+      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SX2Installer.elf",
+      "digest": "sha256:efdec4f8d968ef4a7c1880e75d26b96d212a042a6c208de46f0a859609f6224c"
+     },
+     {
+      "name": "PS5SXHelper-no-data-mount.elf",
+      "size": 2455960,
+      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper-no-data-mount.elf",
+      "digest": "sha256:294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb"
+     },
+     {
+      "name": "PS5SXHelper.elf",
+      "size": 2455960,
+      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper.elf",
+      "digest": "sha256:ae833a6d11002dab008a04c217f24e73cec8327101eab87d5e7bd67876e428f8"
+     }
+    ]
+   },
+   {
     "tag_name": "vk-285-345",
     "name": "PS5SX2 2.61",
     "draft": false,
@@ -17773,34 +17813,6 @@
       "name": "PS5SXHelper.elf",
       "size": 1052384,
       "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-113/PS5SXHelper.elf",
-      "digest": "sha256:737d95a8a1545447c4166b094005704465e420f79f54e882e30e7f9e4cde6210"
-     }
-    ]
-   },
-   {
-    "tag_name": "vk-285-112",
-    "name": "PS5SX2 vk-285-112",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-09-28T22:49:32Z",
-    "html_url": "https://github.com/Swordpdf/PS5SX2/releases/tag/vk-285-112",
-    "assets": [
-     {
-      "name": "PS5SX2-vk-285-112.zip",
-      "size": 16703463,
-      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-112/PS5SX2-vk-285-112.zip",
-      "digest": "sha256:e07800491042706f48e94defb30b28544f30982066dfc84ebe3ddf377bc6fcbf"
-     },
-     {
-      "name": "PS5SX2Installer.elf",
-      "size": 1163096,
-      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-112/PS5SX2Installer.elf",
-      "digest": "sha256:aa041db585eb3fab4d7c26446fd8f672311df19806865d349b76dc724ebd91af"
-     },
-     {
-      "name": "PS5SXHelper.elf",
-      "size": 1052384,
-      "browser_download_url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-112/PS5SXHelper.elf",
       "digest": "sha256:737d95a8a1545447c4166b094005704465e420f79f54e882e30e7f9e4cde6210"
      }
     ]
