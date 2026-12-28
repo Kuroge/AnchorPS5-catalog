@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T20:38:58+00:00",
+ "generatedAt": "2026-12-28T01:02:05+00:00",
  "repos": {
   "alex-free/wolf4sdl-ps5": [
    {
@@ -3101,6 +3101,22 @@
   ],
   "earthonion/garlic-savemgr": [
    {
+    "tag_name": "v2.0.10",
+    "name": "Garlic SaveMgr v2.0.10",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-28T00:35:01Z",
+    "html_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.10",
+    "assets": [
+     {
+      "name": "garlic-savemgr.elf",
+      "size": 2220968,
+      "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.10/garlic-savemgr.elf",
+      "digest": "sha256:a0bd6facfa9ad1829ff0bea516f1b99096c4d399d85e9fc56a3b0d189751b38a"
+     }
+    ]
+   },
+   {
     "tag_name": "v2.0.8-sdk-src",
     "name": "v2.0.8-sdk-src",
     "draft": false,
@@ -3401,22 +3417,6 @@
       "size": 1846688,
       "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v1.15-beta17/garlic-savemgr.elf",
       "digest": "sha256:5f288b5d826008bb28877084ae1e47695e5c35c767dae6f17d3d3a87a551b564"
-     }
-    ]
-   },
-   {
-    "tag_name": "v1.15-beta16",
-    "name": "v1.15-beta16",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-11-08T23:22:22Z",
-    "html_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v1.15-beta16",
-    "assets": [
-     {
-      "name": "garlic-savemgr.elf",
-      "size": 1842656,
-      "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v1.15-beta16/garlic-savemgr.elf",
-      "digest": "sha256:8c14d449a7d8dd0a559608e1e9237822d2ab0c1e7ea41e5119dbee7c82a7bb22"
      }
     ]
    }
@@ -9717,6 +9717,262 @@
   ],
   "nexgen999/evoX-CoreOS": [
    {
+    "tag_name": "v2026.12.27-2229",
+    "name": "PS5 Store AIO Release (v2026.12.27-2229)",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-27T22:40:38Z",
+    "html_url": "https://github.com/nexgen999/evoX-CoreOS/releases/tag/v2026.12.27-2229",
+    "assets": [
+     {
+      "name": "prosperostore-app_aio_part1_latest.zip",
+      "size": 1091630987,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-app_aio_part1_latest.zip",
+      "digest": "sha256:7c4cb3cc493d44c1b3c082f21a61efbb8f0a09ab2c3e20c1d2d76000c8d54758"
+     },
+     {
+      "name": "prosperostore-app_aio_part2_latest.zip",
+      "size": 1466490486,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-app_aio_part2_latest.zip",
+      "digest": "sha256:69b8138e5fbbe4d42b4c96c262b5dbcc2d2f5a792815c81e942cd82651803a44"
+     },
+     {
+      "name": "prosperostore-app_aio_part3_latest.zip",
+      "size": 525523048,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-app_aio_part3_latest.zip",
+      "digest": "sha256:b096f16857fa122c576f97b193332c38a36fb097599ef6a369fa1cd80a5ca89d"
+     },
+     {
+      "name": "prosperostore-app_aio_part4_latest.zip",
+      "size": 1548662627,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-app_aio_part4_latest.zip",
+      "digest": "sha256:19719f2f698ceb8995712b418844898f5c9f5681fde27255d73762e579781617"
+     },
+     {
+      "name": "prosperostore-app_aio_part5_latest.zip",
+      "size": 1491378418,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-app_aio_part5_latest.zip",
+      "digest": "sha256:c7b7a0bb98fb97fa8ecb70b089bbb4e4da78ee7edbd9fa01cd5d55c770df2822"
+     },
+     {
+      "name": "prosperostore-app_aio_part6_latest.zip",
+      "size": 687835150,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-app_aio_part6_latest.zip",
+      "digest": "sha256:934c6210bc33b98b9fc53056dfb748830066285cf28ee3417c6eb7f2de88e74d"
+     },
+     {
+      "name": "prosperostore-game_aio_part1_latest.zip",
+      "size": 1246783676,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part1_latest.zip",
+      "digest": "sha256:aeaefb406137660c68663b810d9e6b5675afe4654761ede9152ab2c18d8a45eb"
+     },
+     {
+      "name": "prosperostore-game_aio_part2_latest.zip",
+      "size": 1420291030,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part2_latest.zip",
+      "digest": "sha256:2f6360d5423a948d1e6ddfe3f99f653546f9623783e2d489e990c058e8f92e27"
+     },
+     {
+      "name": "prosperostore-game_aio_part3_latest.zip",
+      "size": 1464604417,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part3_latest.zip",
+      "digest": "sha256:638755a184b4b1aa7179b7df9fd36ccbdfe717d01182257a130797a80037d12e"
+     },
+     {
+      "name": "prosperostore-game_aio_part4_latest.zip",
+      "size": 1480252934,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part4_latest.zip",
+      "digest": "sha256:d0c3ede6e1c08a45b8a461ca07360f2bcb386828652562ad1e6d9a939f4e1cad"
+     },
+     {
+      "name": "prosperostore-game_aio_part5_latest.zip",
+      "size": 1228999663,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part5_latest.zip",
+      "digest": "sha256:5a44b93672b6e7675f7e70713249af302bf97776e8ed65ef4407fb28ff6427e6"
+     },
+     {
+      "name": "prosperostore-game_aio_part6_latest.zip",
+      "size": 1458523440,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part6_latest.zip",
+      "digest": "sha256:b71b85c33e9cb0df84cadb26c0be88d4697060be09fe3de31495800754296bec"
+     },
+     {
+      "name": "prosperostore-game_aio_part7_latest.zip",
+      "size": 308959278,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-game_aio_part7_latest.zip",
+      "digest": "sha256:7e7864c0ec323e3ef650bce82b2ce0680b8e5e88735464ea19e4d3b4a29e1b9d"
+     },
+     {
+      "name": "prosperostore-tool_aio_part1_latest.zip",
+      "size": 1283846808,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-tool_aio_part1_latest.zip",
+      "digest": "sha256:a2276628d8c70a5b05f70bbfcacdb232da3010760f76e70c39a0685d08c7f4e1"
+     },
+     {
+      "name": "prosperostore-tool_aio_part2_latest.zip",
+      "size": 1472154548,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-tool_aio_part2_latest.zip",
+      "digest": "sha256:cf9c91f0c4d64445606ab9af056dc993fab6416d06fa0a0319e6c4d7cbaf0413"
+     },
+     {
+      "name": "prosperostore-tool_aio_part3_latest.zip",
+      "size": 1384548257,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-tool_aio_part3_latest.zip",
+      "digest": "sha256:c4e55219b0f5341b0525be49306a6929caf8ffaa4c05ac48a71273756490264a"
+     },
+     {
+      "name": "prosperostore-tool_aio_part4_latest.zip",
+      "size": 133478883,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/prosperostore-tool_aio_part4_latest.zip",
+      "digest": "sha256:d289f17fa26eca698e584bfac4f762fb65c534961194eec72557705472827d7e"
+     },
+     {
+      "name": "PS5_apps_aio_part1_latest.zip",
+      "size": 1211761419,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_apps_aio_part1_latest.zip",
+      "digest": "sha256:733ebcd98ade13dfc0a4f24244d27c53b9bd5fa41f436392f99778bc66d0a4aa"
+     },
+     {
+      "name": "PS5_apps_aio_part2_latest.zip",
+      "size": 495055887,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_apps_aio_part2_latest.zip",
+      "digest": "sha256:958b67c5b001dfae818cf54e27b347532673fb07d2e7574ccf9ec73a3b5ae639"
+     },
+     {
+      "name": "PS5_ffpfsc_aio_latest.zip",
+      "size": 108616091,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ffpfsc_aio_latest.zip",
+      "digest": "sha256:4675a57b4550c9b4434216464741488294ac0d6f42608375be9c25f16859dc61"
+     },
+     {
+      "name": "PS5_payloads_aio_latest.zip",
+      "size": 464491181,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_payloads_aio_latest.zip",
+      "digest": "sha256:8869db3730f68fa9c85254d2a15b761e8e253cec70496e9174a0ab57c872d535"
+     },
+     {
+      "name": "PS5_pkg_aio_part1_latest.zip",
+      "size": 941322814,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_pkg_aio_part1_latest.zip",
+      "digest": "sha256:ad6451d129e88f546578134d5d013c2d0efbb55fabd5b2ad2a30ed07d54e54e4"
+     },
+     {
+      "name": "PS5_pkg_aio_part2_latest.zip",
+      "size": 926803324,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_pkg_aio_part2_latest.zip",
+      "digest": "sha256:af1c4de27bfce7ff453918d10b2a06e8493f6276918f032f8173b446052e0959"
+     },
+     {
+      "name": "PS5_ultimate_pack_part10_latest.zip",
+      "size": 1430244928,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part10_latest.zip",
+      "digest": "sha256:562f9360401797e41a92fb142eaf807fffff2159c131edfaaee5107a7a13fb0d"
+     },
+     {
+      "name": "PS5_ultimate_pack_part11_latest.zip",
+      "size": 1282780292,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part11_latest.zip",
+      "digest": "sha256:ba4cde6cc17260024f23b3334dae5ac66fe82ae1e28ba26384d70071733b6a0e"
+     },
+     {
+      "name": "PS5_ultimate_pack_part12_latest.zip",
+      "size": 1548662627,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part12_latest.zip",
+      "digest": "sha256:19719f2f698ceb8995712b418844898f5c9f5681fde27255d73762e579781617"
+     },
+     {
+      "name": "PS5_ultimate_pack_part13_latest.zip",
+      "size": 1488881422,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part13_latest.zip",
+      "digest": "sha256:1364b4aa7595c40c3b9913be5d20c0074107b994bf0c4a9fc5c999bd1c33d503"
+     },
+     {
+      "name": "PS5_ultimate_pack_part14_latest.zip",
+      "size": 1437855775,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part14_latest.zip",
+      "digest": "sha256:8558519c79fa73c7a636037410c05fcc8becd542b0859f180a61e816b5d7384c"
+     },
+     {
+      "name": "PS5_ultimate_pack_part15_latest.zip",
+      "size": 1429211584,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part15_latest.zip",
+      "digest": "sha256:f82e2ee7d641b288972e46fe7e44f8a76c877420470b459488192e3bbfe50be6"
+     },
+     {
+      "name": "PS5_ultimate_pack_part16_latest.zip",
+      "size": 1467983510,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part16_latest.zip",
+      "digest": "sha256:bc1cc327c6814081580a866e8a390a0cebfa7fead5267a2609594f0f3a84f1cf"
+     },
+     {
+      "name": "PS5_ultimate_pack_part17_latest.zip",
+      "size": 1202900205,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part17_latest.zip",
+      "digest": "sha256:524d202ba769f79a40b842ecaddaf5ab20af9510db07b3ea15ba9dc01e9807a3"
+     },
+     {
+      "name": "PS5_ultimate_pack_part18_latest.zip",
+      "size": 659974194,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part18_latest.zip",
+      "digest": "sha256:cec498ed7a1c22151a45455548b3473c2732869998bb88b8b574fc1a0af25213"
+     },
+     {
+      "name": "PS5_ultimate_pack_part1_latest.zip",
+      "size": 904316333,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part1_latest.zip",
+      "digest": "sha256:5f6a910ab87e73fdd6a9749a525ad7fee8de3088a2466b315a04a02dec24e506"
+     },
+     {
+      "name": "PS5_ultimate_pack_part2_latest.zip",
+      "size": 865202312,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part2_latest.zip",
+      "digest": "sha256:abb40198b6a70a390ed5a792935fd42fffd062eb4a21869c5490ee9f5db68eec"
+     },
+     {
+      "name": "PS5_ultimate_pack_part3_latest.zip",
+      "size": 1407708546,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part3_latest.zip",
+      "digest": "sha256:ce264ca19ba9595c03f3123ca4afe8c20b5da8077572530d249bbdc03437f92c"
+     },
+     {
+      "name": "PS5_ultimate_pack_part4_latest.zip",
+      "size": 1481336397,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part4_latest.zip",
+      "digest": "sha256:196dc9250b61b7cedeba118e23024f19bd6ea8acc67e66915bb84f6774c01edf"
+     },
+     {
+      "name": "PS5_ultimate_pack_part5_latest.zip",
+      "size": 1470663195,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part5_latest.zip",
+      "digest": "sha256:86baf424f06df8ac80f2edce2cd48896bb2a25dd6b5feb6458d0126da042e572"
+     },
+     {
+      "name": "PS5_ultimate_pack_part6_latest.zip",
+      "size": 1463645176,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part6_latest.zip",
+      "digest": "sha256:80c38eb02074b82a4e48e946d52ba47d20e814256349d19c0c3b6fa62391061d"
+     },
+     {
+      "name": "PS5_ultimate_pack_part7_latest.zip",
+      "size": 1400315429,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part7_latest.zip",
+      "digest": "sha256:b70f10d4ed70062d205941faef92c8fdb5f6097ae4dd8f0b2dadc1ca10790899"
+     },
+     {
+      "name": "PS5_ultimate_pack_part8_latest.zip",
+      "size": 1488441812,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part8_latest.zip",
+      "digest": "sha256:eabf0685fb9079edf667eef214b0d90d621c2fbd30b2214825ea5f7eba9dd4c9"
+     },
+     {
+      "name": "PS5_ultimate_pack_part9_latest.zip",
+      "size": 1411890519,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.27-2229/PS5_ultimate_pack_part9_latest.zip",
+      "digest": "sha256:a8a188fbc342c56f9bea15654ddda6ba3ac136deb61a14d304c4add30ccbb375"
+     }
+    ]
+   },
+   {
     "tag_name": "v2026.12.27-1258",
     "name": "PS5 Store AIO Release (v2026.12.27-1258)",
     "draft": false,
@@ -10221,248 +10477,254 @@
     "name": "PS5 Store AIO - Latest (Permanent)",
     "draft": false,
     "prerelease": false,
-    "published_at": "2026-12-27T13:16:54Z",
+    "published_at": "2026-12-27T22:51:19Z",
     "html_url": "https://github.com/nexgen999/evoX-CoreOS/releases/tag/latest",
     "assets": [
      {
       "name": "prosperostore-app_aio_part1_latest.zip",
-      "size": 1091580622,
+      "size": 1091630987,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part1_latest.zip",
-      "digest": "sha256:763053771a5f4d05f2eaead9cde61f6d4001d4571b636e41795069a9dcb4baa9"
+      "digest": "sha256:7c4cb3cc493d44c1b3c082f21a61efbb8f0a09ab2c3e20c1d2d76000c8d54758"
      },
      {
       "name": "prosperostore-app_aio_part2_latest.zip",
-      "size": 1460696366,
+      "size": 1466490486,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part2_latest.zip",
-      "digest": "sha256:cf11a8eaada2d0b8abd1f911248802840bdfd45d63f15d3490d1ecfa5c540a95"
+      "digest": "sha256:69b8138e5fbbe4d42b4c96c262b5dbcc2d2f5a792815c81e942cd82651803a44"
      },
      {
       "name": "prosperostore-app_aio_part3_latest.zip",
-      "size": 483324719,
+      "size": 525523048,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part3_latest.zip",
-      "digest": "sha256:ff40503a2e601ce7fa7e6db0cdb6197f79392d5a923ca3feb904581f64998f28"
+      "digest": "sha256:b096f16857fa122c576f97b193332c38a36fb097599ef6a369fa1cd80a5ca89d"
      },
      {
       "name": "prosperostore-app_aio_part4_latest.zip",
       "size": 1548662627,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part4_latest.zip",
-      "digest": "sha256:b633db39ceaa13a0ba5e8753aa39214bb230d1213dd38f531b8818eaebface91"
+      "digest": "sha256:19719f2f698ceb8995712b418844898f5c9f5681fde27255d73762e579781617"
      },
      {
       "name": "prosperostore-app_aio_part5_latest.zip",
-      "size": 1490495757,
+      "size": 1491378418,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part5_latest.zip",
-      "digest": "sha256:be448b2fd965f2347b42d07fa79fb63d7fbd771e68a4693080860c690a1eb0b9"
+      "digest": "sha256:c7b7a0bb98fb97fa8ecb70b089bbb4e4da78ee7edbd9fa01cd5d55c770df2822"
      },
      {
       "name": "prosperostore-app_aio_part6_latest.zip",
       "size": 687835150,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-app_aio_part6_latest.zip",
-      "digest": "sha256:2770e3732a401e0c4f7de51b8b7c73b8619ecf7804fe1c47ee94066bff43f470"
+      "digest": "sha256:934c6210bc33b98b9fc53056dfb748830066285cf28ee3417c6eb7f2de88e74d"
      },
      {
       "name": "prosperostore-game_aio_part1_latest.zip",
       "size": 1246783676,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part1_latest.zip",
-      "digest": "sha256:926ad895e40dd26534688d61fdba9298b1123c19b44d94d8b978132ef963f4ca"
+      "digest": "sha256:aeaefb406137660c68663b810d9e6b5675afe4654761ede9152ab2c18d8a45eb"
      },
      {
       "name": "prosperostore-game_aio_part2_latest.zip",
-      "size": 1475041300,
+      "size": 1420291030,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part2_latest.zip",
-      "digest": "sha256:0eb64dc9954b09c0b058d4ab512e7ee54357426960f2d5cc1032295896937950"
+      "digest": "sha256:2f6360d5423a948d1e6ddfe3f99f653546f9623783e2d489e990c058e8f92e27"
      },
      {
       "name": "prosperostore-game_aio_part3_latest.zip",
-      "size": 1440318031,
+      "size": 1464604417,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part3_latest.zip",
-      "digest": "sha256:357ede1984c8e881288b7f248bccd22ac7a44ce4ee41336eec1560c78697e31d"
+      "digest": "sha256:638755a184b4b1aa7179b7df9fd36ccbdfe717d01182257a130797a80037d12e"
      },
      {
       "name": "prosperostore-game_aio_part4_latest.zip",
-      "size": 1450223162,
+      "size": 1480252934,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part4_latest.zip",
-      "digest": "sha256:9e92e3bff974c1cb02d2133b882599e08f3cbea10fa9afa00a4c3cbeabc36a66"
+      "digest": "sha256:d0c3ede6e1c08a45b8a461ca07360f2bcb386828652562ad1e6d9a939f4e1cad"
      },
      {
       "name": "prosperostore-game_aio_part5_latest.zip",
-      "size": 1190911308,
+      "size": 1228999663,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part5_latest.zip",
-      "digest": "sha256:34e676d3209c854e528529725c4d86a8997f2db602116250dc99090d78392463"
+      "digest": "sha256:5a44b93672b6e7675f7e70713249af302bf97776e8ed65ef4407fb28ff6427e6"
      },
      {
       "name": "prosperostore-game_aio_part6_latest.zip",
       "size": 1458523440,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part6_latest.zip",
-      "digest": "sha256:014f5c212fe6c8a30f5d5d93b7729606b5c5a5368b2ef39ff0dff2c1596807a7"
+      "digest": "sha256:b71b85c33e9cb0df84cadb26c0be88d4697060be09fe3de31495800754296bec"
      },
      {
       "name": "prosperostore-game_aio_part7_latest.zip",
-      "size": 308941139,
+      "size": 308959278,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-game_aio_part7_latest.zip",
-      "digest": "sha256:f1dce37b3f1879d31cd9bfd032f3aeb4e8cc68164f34fc3bd60cb10e5016cba5"
+      "digest": "sha256:7e7864c0ec323e3ef650bce82b2ce0680b8e5e88735464ea19e4d3b4a29e1b9d"
      },
      {
       "name": "prosperostore-tool_aio_part1_latest.zip",
-      "size": 1283716818,
+      "size": 1283846808,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-tool_aio_part1_latest.zip",
-      "digest": "sha256:83f76945a77c219293772ba28ad2efaea48bddadda495adc8c022ee4dcebd9c8"
+      "digest": "sha256:a2276628d8c70a5b05f70bbfcacdb232da3010760f76e70c39a0685d08c7f4e1"
      },
      {
       "name": "prosperostore-tool_aio_part2_latest.zip",
-      "size": 1472154408,
+      "size": 1472154548,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-tool_aio_part2_latest.zip",
-      "digest": "sha256:61251a829651d8b35573340bb37d0409444de5a53d983d9b5f6d9930229b85bd"
+      "digest": "sha256:cf9c91f0c4d64445606ab9af056dc993fab6416d06fa0a0319e6c4d7cbaf0413"
      },
      {
       "name": "prosperostore-tool_aio_part3_latest.zip",
-      "size": 1454461532,
+      "size": 1384548257,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-tool_aio_part3_latest.zip",
-      "digest": "sha256:37b92f607b94276108280588143e8df67af4b82829717460eef6fea86ace9a81"
+      "digest": "sha256:c4e55219b0f5341b0525be49306a6929caf8ffaa4c05ac48a71273756490264a"
+     },
+     {
+      "name": "prosperostore-tool_aio_part4_latest.zip",
+      "size": 133478883,
+      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/prosperostore-tool_aio_part4_latest.zip",
+      "digest": "sha256:d289f17fa26eca698e584bfac4f762fb65c534961194eec72557705472827d7e"
      },
      {
       "name": "PS5_apps_aio_part1_latest.zip",
-      "size": 1444175717,
+      "size": 1211761419,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_apps_aio_part1_latest.zip",
-      "digest": "sha256:07e597f66010e6aa5903d70a86f74a8ab251b6f9979355137ec28387f656092f"
+      "digest": "sha256:733ebcd98ade13dfc0a4f24244d27c53b9bd5fa41f436392f99778bc66d0a4aa"
      },
      {
       "name": "PS5_apps_aio_part2_latest.zip",
-      "size": 226670186,
+      "size": 495055887,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_apps_aio_part2_latest.zip",
-      "digest": "sha256:d96dbdadd15db375002e08ad00928c71daaa4f0a5492dc3a669af5c425f65526"
+      "digest": "sha256:958b67c5b001dfae818cf54e27b347532673fb07d2e7574ccf9ec73a3b5ae639"
      },
      {
       "name": "PS5_ffpfsc_aio_latest.zip",
       "size": 108616091,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ffpfsc_aio_latest.zip",
-      "digest": "sha256:33419541c9b18abfc005433888512b49d39b1bdf6ff2c35edcf6cbd41788c62e"
+      "digest": "sha256:4675a57b4550c9b4434216464741488294ac0d6f42608375be9c25f16859dc61"
      },
      {
       "name": "PS5_payloads_aio_latest.zip",
-      "size": 464270673,
+      "size": 464491181,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_payloads_aio_latest.zip",
-      "digest": "sha256:5beffc511dbe4029ca4f7b4615443d88fd68a6021e55d6497c281d6b9c6600f1"
+      "digest": "sha256:8869db3730f68fa9c85254d2a15b761e8e253cec70496e9174a0ab57c872d535"
      },
      {
       "name": "PS5_pkg_aio_part1_latest.zip",
       "size": 941322814,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_pkg_aio_part1_latest.zip",
-      "digest": "sha256:18bf5d3bf2c0930dde3c5b23d3cf73701c2d30047ed4a2f8df1d27c011c5e44e"
+      "digest": "sha256:ad6451d129e88f546578134d5d013c2d0efbb55fabd5b2ad2a30ed07d54e54e4"
      },
      {
       "name": "PS5_pkg_aio_part2_latest.zip",
       "size": 926803324,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_pkg_aio_part2_latest.zip",
-      "digest": "sha256:157441551ddbda832604160ca196c228dd45c5f76b62ee79094eb83912b879f7"
+      "digest": "sha256:af1c4de27bfce7ff453918d10b2a06e8493f6276918f032f8173b446052e0959"
      },
      {
       "name": "PS5_ultimate_pack_part10_latest.zip",
-      "size": 1415615270,
+      "size": 1430244928,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part10_latest.zip",
-      "digest": "sha256:1cade8c7ba19f0aa24a0a6105cda27189723dcdf1c8ab06bbfdb76509d2273cf"
+      "digest": "sha256:562f9360401797e41a92fb142eaf807fffff2159c131edfaaee5107a7a13fb0d"
      },
      {
       "name": "PS5_ultimate_pack_part11_latest.zip",
-      "size": 1249468975,
+      "size": 1282780292,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part11_latest.zip",
-      "digest": "sha256:d651bf3a7cea861fbb098c59bfd294a6d844da9302b720b77ccd8d1eccb49b0d"
+      "digest": "sha256:ba4cde6cc17260024f23b3334dae5ac66fe82ae1e28ba26384d70071733b6a0e"
      },
      {
       "name": "PS5_ultimate_pack_part12_latest.zip",
       "size": 1548662627,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part12_latest.zip",
-      "digest": "sha256:b633db39ceaa13a0ba5e8753aa39214bb230d1213dd38f531b8818eaebface91"
+      "digest": "sha256:19719f2f698ceb8995712b418844898f5c9f5681fde27255d73762e579781617"
      },
      {
       "name": "PS5_ultimate_pack_part13_latest.zip",
-      "size": 1488868401,
+      "size": 1488881422,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part13_latest.zip",
-      "digest": "sha256:1dd8d883d809a71efa9fd88ae2350665f1c933f2e007df0ecdd8eaa4cde985f6"
+      "digest": "sha256:1364b4aa7595c40c3b9913be5d20c0074107b994bf0c4a9fc5c999bd1c33d503"
      },
      {
       "name": "PS5_ultimate_pack_part14_latest.zip",
-      "size": 1360100028,
+      "size": 1437855775,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part14_latest.zip",
-      "digest": "sha256:397edc0bc759c55acc5e5d6bfbf86d6b6ffc804e36a7f9cddf4b6f0852c09a60"
+      "digest": "sha256:8558519c79fa73c7a636037410c05fcc8becd542b0859f180a61e816b5d7384c"
      },
      {
       "name": "PS5_ultimate_pack_part15_latest.zip",
-      "size": 1428341944,
+      "size": 1429211584,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part15_latest.zip",
-      "digest": "sha256:f0dc730729e07c7a0f9376eaa55e55de66d0b9f94c92fca8fcb0c4dc946e0b19"
+      "digest": "sha256:f82e2ee7d641b288972e46fe7e44f8a76c877420470b459488192e3bbfe50be6"
      },
      {
       "name": "PS5_ultimate_pack_part16_latest.zip",
-      "size": 1467981171,
+      "size": 1467983510,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part16_latest.zip",
-      "digest": "sha256:adda72b8d234ffc04ac68632b0a8cd3530637dd6f5c33e8cf9a0283a96db8cdd"
+      "digest": "sha256:bc1cc327c6814081580a866e8a390a0cebfa7fead5267a2609594f0f3a84f1cf"
      },
      {
       "name": "PS5_ultimate_pack_part17_latest.zip",
-      "size": 1202882066,
+      "size": 1202900205,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part17_latest.zip",
-      "digest": "sha256:64fca2a09993a9177511b92f416d937582206436012baee2b553b5ac459d0879"
+      "digest": "sha256:524d202ba769f79a40b842ecaddaf5ab20af9510db07b3ea15ba9dc01e9807a3"
      },
      {
       "name": "PS5_ultimate_pack_part18_latest.zip",
       "size": 659974194,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part18_latest.zip",
-      "digest": "sha256:b9b4dd86f49a9cb3bf2fc40c27b8008694fbac3f46b0aabf68998271f5a42c65"
+      "digest": "sha256:cec498ed7a1c22151a45455548b3473c2732869998bb88b8b574fc1a0af25213"
      },
      {
       "name": "PS5_ultimate_pack_part1_latest.zip",
-      "size": 904095825,
+      "size": 904316333,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part1_latest.zip",
-      "digest": "sha256:5393ca982800e6ad68133f12f3eb77336408a0047c7f0b6fe3284dced569913b"
+      "digest": "sha256:5f6a910ab87e73fdd6a9749a525ad7fee8de3088a2466b315a04a02dec24e506"
      },
      {
       "name": "PS5_ultimate_pack_part2_latest.zip",
       "size": 865202312,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part2_latest.zip",
-      "digest": "sha256:f358a4430d354bc6b543b9600b12ac0d6c1e917bd6d4ce49cf40f12143909ef8"
+      "digest": "sha256:abb40198b6a70a390ed5a792935fd42fffd062eb4a21869c5490ee9f5db68eec"
      },
      {
       "name": "PS5_ultimate_pack_part3_latest.zip",
-      "size": 1433540629,
+      "size": 1407708546,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part3_latest.zip",
-      "digest": "sha256:014f9b2b82f169f55cf6d5e680598bdcd11a069f0dc81acc5486b85c6245922d"
+      "digest": "sha256:ce264ca19ba9595c03f3123ca4afe8c20b5da8077572530d249bbdc03437f92c"
      },
      {
       "name": "PS5_ultimate_pack_part4_latest.zip",
-      "size": 1440772641,
+      "size": 1481336397,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part4_latest.zip",
-      "digest": "sha256:4899179dc269c23290d32ee454bcaf16a854f19318e9b64c066dcb84e8825215"
+      "digest": "sha256:196dc9250b61b7cedeba118e23024f19bd6ea8acc67e66915bb84f6774c01edf"
      },
      {
       "name": "PS5_ultimate_pack_part5_latest.zip",
-      "size": 1449292725,
+      "size": 1470663195,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part5_latest.zip",
-      "digest": "sha256:54131558ef47ecdfe780c677e182a7a430b19e0849415988950ff741cc9554a6"
+      "digest": "sha256:86baf424f06df8ac80f2edce2cd48896bb2a25dd6b5feb6458d0126da042e572"
      },
      {
       "name": "PS5_ultimate_pack_part6_latest.zip",
       "size": 1463645176,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part6_latest.zip",
-      "digest": "sha256:21f96e50701b51c2c47d90e20df5e17cc8fda528b2d0a99749b26f2d506692aa"
+      "digest": "sha256:80c38eb02074b82a4e48e946d52ba47d20e814256349d19c0c3b6fa62391061d"
      },
      {
       "name": "PS5_ultimate_pack_part7_latest.zip",
-      "size": 1400265814,
+      "size": 1400315429,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part7_latest.zip",
-      "digest": "sha256:4b8f9ab750483706d007643689ade09d2df5edacdde698d6fc85cd77fb46549e"
+      "digest": "sha256:b70f10d4ed70062d205941faef92c8fdb5f6097ae4dd8f0b2dadc1ca10790899"
      },
      {
       "name": "PS5_ultimate_pack_part8_latest.zip",
-      "size": 1480594373,
+      "size": 1488441812,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part8_latest.zip",
-      "digest": "sha256:1a84ecdd1839a2a3a745b03dfd88217c7bb5ae7fa2e3ef6d91395cb5f606b079"
+      "digest": "sha256:eabf0685fb9079edf667eef214b0d90d621c2fbd30b2214825ea5f7eba9dd4c9"
      },
      {
       "name": "PS5_ultimate_pack_part9_latest.zip",
-      "size": 1396224601,
+      "size": 1411890519,
       "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/latest/PS5_ultimate_pack_part9_latest.zip",
-      "digest": "sha256:58e669d48153e4ae68ab5905c8db5f66001d7210116c29009a9c09b99696352a"
+      "digest": "sha256:a8a188fbc342c56f9bea15654ddda6ba3ac136deb61a14d304c4add30ccbb375"
      }
     ]
    },
@@ -11197,250 +11459,6 @@
       "digest": "sha256:29f2129bbc729e49b61e0b3810b11d068a9efe9a3a9a28029a22115030b76bd0"
      }
     ]
-   },
-   {
-    "tag_name": "v2026.12.25-2255",
-    "name": "PS5 Store AIO Release (v2026.12.25-2255)",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-12-25T23:03:32Z",
-    "html_url": "https://github.com/nexgen999/evoX-CoreOS/releases/tag/v2026.12.25-2255",
-    "assets": [
-     {
-      "name": "prosperostore-app_aio_part1_latest.zip",
-      "size": 1467729131,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-app_aio_part1_latest.zip",
-      "digest": "sha256:eb96dcd1b68d228c97788bc257f5df8ee1ea1d571bd3df1f4b7bfe6f2950e07a"
-     },
-     {
-      "name": "prosperostore-app_aio_part2_latest.zip",
-      "size": 1422772323,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-app_aio_part2_latest.zip",
-      "digest": "sha256:580d8571207f6d6480e260d3803fc3152a086f1be66d922faf7121b9ebc66e68"
-     },
-     {
-      "name": "prosperostore-app_aio_part3_latest.zip",
-      "size": 111088885,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-app_aio_part3_latest.zip",
-      "digest": "sha256:ea3878e751404443086265c940fb91ed38b3795f8fe29fe0cf52284ab39a5dbc"
-     },
-     {
-      "name": "prosperostore-app_aio_part4_latest.zip",
-      "size": 1548662627,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-app_aio_part4_latest.zip",
-      "digest": "sha256:72c95a0b64d8144542ca9670db836a487ec785ace1fa38aebf65e43e39b4eafb"
-     },
-     {
-      "name": "prosperostore-app_aio_part5_latest.zip",
-      "size": 1490093031,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-app_aio_part5_latest.zip",
-      "digest": "sha256:74ba0da26e853ea4378884c4d20c5d0390b9d9abe92ef6f6819ef81f3ba72c1a"
-     },
-     {
-      "name": "prosperostore-app_aio_part6_latest.zip",
-      "size": 684400368,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-app_aio_part6_latest.zip",
-      "digest": "sha256:03929e38376668f35f81c3182f97accb191f123cd58385670ef423ea18269a90"
-     },
-     {
-      "name": "prosperostore-game_aio_part1_latest.zip",
-      "size": 1246776931,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-game_aio_part1_latest.zip",
-      "digest": "sha256:32232644711133e9c96c38c28381d28486d38396cc01e2c4dd084ed2278b2a51"
-     },
-     {
-      "name": "prosperostore-game_aio_part2_latest.zip",
-      "size": 1475041300,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-game_aio_part2_latest.zip",
-      "digest": "sha256:6370f9dfe11a221636f9b15bfcc00d0b278bbf85185e8076ef52f7d53a9335b3"
-     },
-     {
-      "name": "prosperostore-game_aio_part3_latest.zip",
-      "size": 1440615654,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-game_aio_part3_latest.zip",
-      "digest": "sha256:8de204ff84cf04817e207ce7e6572b2f74c8b14311988358c304a40dc347322b"
-     },
-     {
-      "name": "prosperostore-game_aio_part4_latest.zip",
-      "size": 1299601709,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-game_aio_part4_latest.zip",
-      "digest": "sha256:329792d20a5d0841f9efe04ea4b291f4d33c973be55d3c43322c3b9dc51da847"
-     },
-     {
-      "name": "prosperostore-game_aio_part5_latest.zip",
-      "size": 1423542413,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-game_aio_part5_latest.zip",
-      "digest": "sha256:776bc1c1cf5794f69af22ae68667e5b802ef9d2db8a6ac046fc0fa18f8fac84e"
-     },
-     {
-      "name": "prosperostore-game_aio_part6_latest.zip",
-      "size": 1462659656,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-game_aio_part6_latest.zip",
-      "digest": "sha256:8c9ffa42b6ed4e5a88cabba0c7e470ba619f7da2096b6a12c5f774ae1f18f8fd"
-     },
-     {
-      "name": "prosperostore-tool_aio_part1_latest.zip",
-      "size": 1283716818,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-tool_aio_part1_latest.zip",
-      "digest": "sha256:38c789e31d155569a5a98452afc186bf56f23b5679596cf01911b50d17ccb652"
-     },
-     {
-      "name": "prosperostore-tool_aio_part2_latest.zip",
-      "size": 1421542042,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-tool_aio_part2_latest.zip",
-      "digest": "sha256:635d6eacb35eb36a5993aef5656526987630656d416c2b8fc803d6cf7db9a95f"
-     },
-     {
-      "name": "prosperostore-tool_aio_part3_latest.zip",
-      "size": 1384512480,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/prosperostore-tool_aio_part3_latest.zip",
-      "digest": "sha256:0b666396224d794e2991c71b0c904a2fe71c247d852d7f786f9ff6aeb8777bef"
-     },
-     {
-      "name": "PS5_apps_aio_part1_latest.zip",
-      "size": 1175790016,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_apps_aio_part1_latest.zip",
-      "digest": "sha256:5f7a28bc8ae0ed569e95a8012e809042bb1e64805f9866bd7dd16481f094dcc2"
-     },
-     {
-      "name": "PS5_apps_aio_part2_latest.zip",
-      "size": 495055887,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_apps_aio_part2_latest.zip",
-      "digest": "sha256:77c81bd49e88388200ef13ab902c095341f8826a7b8b8ff943554667f325951f"
-     },
-     {
-      "name": "PS5_ffpfsc_aio_latest.zip",
-      "size": 108616091,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ffpfsc_aio_latest.zip",
-      "digest": "sha256:e4e5b45db503d6e0fd863f853ad53b03edbfd20504b1e891338f13384a0f6387"
-     },
-     {
-      "name": "PS5_payloads_aio_latest.zip",
-      "size": 444862474,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_payloads_aio_latest.zip",
-      "digest": "sha256:ed90de746e2af4dc163fe85242859b3b02452d858596078ce9aa9a12ddce014c"
-     },
-     {
-      "name": "PS5_pkg_aio_part1_latest.zip",
-      "size": 941322814,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_pkg_aio_part1_latest.zip",
-      "digest": "sha256:9138da00ecf3ec1f1bc78f68f80536636fa9c4eceb39bfd5699b78ddd09173a3"
-     },
-     {
-      "name": "PS5_pkg_aio_part2_latest.zip",
-      "size": 926803324,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_pkg_aio_part2_latest.zip",
-      "digest": "sha256:a96a453e46f474d53f3d53580fb2f2d414d05b315c5068bddfa5f47901c7a113"
-     },
-     {
-      "name": "PS5_ultimate_pack_part10_latest.zip",
-      "size": 1430059099,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part10_latest.zip",
-      "digest": "sha256:1431e1b5b88346b5f3015ae016a785253603a7438d43c233f0595e4a83223b05"
-     },
-     {
-      "name": "PS5_ultimate_pack_part11_latest.zip",
-      "size": 792108754,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part11_latest.zip",
-      "digest": "sha256:9e0e32b4f4f8d5300d5adba23f09fa64670a5796aebb38a9069214e59d394a0b"
-     },
-     {
-      "name": "PS5_ultimate_pack_part12_latest.zip",
-      "size": 1548662627,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part12_latest.zip",
-      "digest": "sha256:72c95a0b64d8144542ca9670db836a487ec785ace1fa38aebf65e43e39b4eafb"
-     },
-     {
-      "name": "PS5_ultimate_pack_part13_latest.zip",
-      "size": 1488467345,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part13_latest.zip",
-      "digest": "sha256:869d5b192fd852fd7bc7b37b8bb17a1a778e6ede21410d3d58713006f64c8aa9"
-     },
-     {
-      "name": "PS5_ultimate_pack_part14_latest.zip",
-      "size": 1333970377,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part14_latest.zip",
-      "digest": "sha256:643705f679db90bf95a34f4e12126f24ad8076dd53d71c94709c7579434bcd51"
-     },
-     {
-      "name": "PS5_ultimate_pack_part15_latest.zip",
-      "size": 1419594017,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part15_latest.zip",
-      "digest": "sha256:0d48d00997397caf7251ac99f2e163346723268e8c3ece8a6bf97656419b747e"
-     },
-     {
-      "name": "PS5_ultimate_pack_part16_latest.zip",
-      "size": 1478668526,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part16_latest.zip",
-      "digest": "sha256:4100a0ba6bc3dd86ead10ca7aaef8237b136e3efca3bb3f8117f58d4b2fd7753"
-     },
-     {
-      "name": "PS5_ultimate_pack_part17_latest.zip",
-      "size": 1328792824,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part17_latest.zip",
-      "digest": "sha256:8dfeb82b9f600fbdafc0fad5a488feb119b9f8c258f18034637fa17f4de8e5f9"
-     },
-     {
-      "name": "PS5_ultimate_pack_part18_latest.zip",
-      "size": 490178308,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part18_latest.zip",
-      "digest": "sha256:f3e4137536f09b5a80990ca75c0f8fb7e65693cdfe9b47a1bf480181188b01cf"
-     },
-     {
-      "name": "PS5_ultimate_pack_part1_latest.zip",
-      "size": 983783201,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part1_latest.zip",
-      "digest": "sha256:ead9b56fed39ee9b0fd91c3c209a1541a05aa5ba6d5339e638095bae1d79ddfe"
-     },
-     {
-      "name": "PS5_ultimate_pack_part2_latest.zip",
-      "size": 1388528543,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part2_latest.zip",
-      "digest": "sha256:2aa4293ab794f0645903d7f973c496b76c83c1a4b218de91fef195253387fe52"
-     },
-     {
-      "name": "PS5_ultimate_pack_part3_latest.zip",
-      "size": 1225082931,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part3_latest.zip",
-      "digest": "sha256:0ce4be1e904fa96029c20214e95ef6757b3f66ad1dba397b78e933872db34957"
-     },
-     {
-      "name": "PS5_ultimate_pack_part4_latest.zip",
-      "size": 1460209597,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part4_latest.zip",
-      "digest": "sha256:781721165dd1e925c9abd428f22f8b059df25dbb4558308df1e04cc278012a3a"
-     },
-     {
-      "name": "PS5_ultimate_pack_part5_latest.zip",
-      "size": 1454285948,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part5_latest.zip",
-      "digest": "sha256:71fb7f92bc2e48f0da8303fd2ae6ed60244a9bb56fd5838a107d9238c94ee159"
-     },
-     {
-      "name": "PS5_ultimate_pack_part6_latest.zip",
-      "size": 1122606895,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part6_latest.zip",
-      "digest": "sha256:1e16387d1e912d04765e5b7277614692dc45441d336030883bed3fbcf92c6374"
-     },
-     {
-      "name": "PS5_ultimate_pack_part7_latest.zip",
-      "size": 1443871650,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part7_latest.zip",
-      "digest": "sha256:8d100263a12d0561e5e53aacbff0530ca3dadb8d26bfb015985cfbe959c9bea1"
-     },
-     {
-      "name": "PS5_ultimate_pack_part8_latest.zip",
-      "size": 1393126487,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part8_latest.zip",
-      "digest": "sha256:8065d4a08addac0e5e847af1281aebeb5230fac121847a8151ca9214ae654ae7"
-     },
-     {
-      "name": "PS5_ultimate_pack_part9_latest.zip",
-      "size": 1473208779,
-      "browser_download_url": "https://github.com/nexgen999/evoX-CoreOS/releases/download/v2026.12.25-2255/PS5_ultimate_pack_part9_latest.zip",
-      "digest": "sha256:cefe06a188ffe778a96e357480dd5c608d1ab70e6371ba4c31ac616dec953f4b"
-     }
-    ]
    }
   ],
   "nexgen999/PS5-Repository-List": [],
@@ -12066,6 +12084,226 @@
    }
   ],
   "phantomptr/ps5upload": [
+   {
+    "tag_name": "v14.0.13",
+    "name": "v14.0.13",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-27T23:22:35Z",
+    "html_url": "https://github.com/phantomptr/ps5upload/releases/tag/v14.0.13",
+    "assets": [
+     {
+      "name": "altstore.json",
+      "size": 18148,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/altstore.json",
+      "digest": "sha256:87595d05d5fd88f490ce229d2cace6bcc2a4e09f5ed5efb8b5ec7a706208eb9f"
+     },
+     {
+      "name": "latest.json",
+      "size": 4643,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/latest.json",
+      "digest": "sha256:2d651d711ed08c69a8effe36c48bbd165f3073341a14a51d77f64d1366f94fef"
+     },
+     {
+      "name": "LICENSE",
+      "size": 35149,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/LICENSE",
+      "digest": "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+     },
+     {
+      "name": "Play-for-PS4-FAKE99262-14.0.13.pkg",
+      "size": 36700160,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/Play-for-PS4-FAKE99262-14.0.13.pkg",
+      "digest": "sha256:507b657639fec8843e76a9c546e7ab2f57312daed5852ca1a95572a0fd8b1403"
+     },
+     {
+      "name": "PS5Upload-14.0.13-android-armv7.apk",
+      "size": 119304397,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-android-armv7.apk",
+      "digest": "sha256:57fcf800ae27aa8a3da438e610ef0b299ee31cd0e73affcab6e727e27a8e19c5"
+     },
+     {
+      "name": "PS5Upload-14.0.13-android.apk",
+      "size": 145641675,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-android.apk",
+      "digest": "sha256:f4fd3c352e74a119d5cf77c81ff13f26ea87fbc91f8f16992f0bde9616ff027d"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-arm64.AppImage",
+      "size": 243317256,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-arm64.AppImage",
+      "digest": "sha256:1862b6c6617198f0daab679ccf996d994dcd3643d05ef2b205b2ef0e9e4edd04"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-arm64.deb",
+      "size": 98065156,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-arm64.deb",
+      "digest": "sha256:daaa2cf341d630eca903d933724622ee76719a9323a4ffa6c5e23ecce302a7c4"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-arm64.rpm",
+      "size": 98070591,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-arm64.rpm",
+      "digest": "sha256:21442a5d6e173ddd391e76061c787fdbfdc915ed50e455cb3c46c2f81e73162d"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-arm64.zip",
+      "size": 242434421,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-arm64.zip",
+      "digest": "sha256:0d0df5f6b1f525fe36396cc2f2afe9b3f7b842b3949fa066b5c65b078f98dc54"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-x64.AppImage",
+      "size": 250092024,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-x64.AppImage",
+      "digest": "sha256:f8528822f58ebbabf363f1c1ddd8dea2dc1da7dc5996f9264bf211c5904399af"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-x64.deb",
+      "size": 95736064,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-x64.deb",
+      "digest": "sha256:60f929cbfd3838e8e1016a46c2d07dfdcfda801a8b38090c75d5e9caed9308f4"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-x64.rpm",
+      "size": 95741400,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-x64.rpm",
+      "digest": "sha256:ceef282d6d20511a792bbac1a9c3b088d4aaa884faebbfa9342db74a398bcaf3"
+     },
+     {
+      "name": "PS5Upload-14.0.13-linux-x64.zip",
+      "size": 249125196,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-linux-x64.zip",
+      "digest": "sha256:a151450a5bd88a7980628a0ec26975991c11054b89ba89a21d4099b533c42bcc"
+     },
+     {
+      "name": "PS5Upload-14.0.13-mac-arm64.dmg",
+      "size": 95660911,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-mac-arm64.dmg",
+      "digest": "sha256:ea3ede20c26e6c5efa00804328a915979189f11c5f0a49b03f66069c93a629f1"
+     },
+     {
+      "name": "PS5Upload-14.0.13-mac-x64.dmg",
+      "size": 101333203,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-mac-x64.dmg",
+      "digest": "sha256:0ec336c449b07e657dd4e13950a0b1cf116866324b8c61a30186f8ab36b4dd68"
+     },
+     {
+      "name": "PS5Upload-14.0.13-win-arm64-setup.exe",
+      "size": 74697683,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-win-arm64-setup.exe",
+      "digest": "sha256:5570e2aa0935fd77009fcb132b2bbf87ac6199c1e617c195a165fd62fd444a3b"
+     },
+     {
+      "name": "PS5Upload-14.0.13-win-arm64.zip",
+      "size": 93493401,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-win-arm64.zip",
+      "digest": "sha256:124b69209acb35aa0d816f3b844ebd09dc960372418ed1af0416791bdf14a3e5"
+     },
+     {
+      "name": "PS5Upload-14.0.13-win-x64-setup.exe",
+      "size": 72430787,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-win-x64-setup.exe",
+      "digest": "sha256:86759ee57f75b6cac227192aa8b6e2143e93e8cd525413f7cb5d19a54d423760"
+     },
+     {
+      "name": "PS5Upload-14.0.13-win-x64.zip",
+      "size": 90762339,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-14.0.13-win-x64.zip",
+      "digest": "sha256:d4317e0f420542ba678c14b4a2f2c1ba8527c7b998c49a81627a4f0cd1c3603b"
+     },
+     {
+      "name": "ps5upload-14.0.13.elf",
+      "size": 12735376,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-14.0.13.elf",
+      "digest": "sha256:734e4ad7fc15947116be39bf88bbf69c24166577e6532a0a02330e647219985e"
+     },
+     {
+      "name": "ps5upload-engine-14.0.13-linux-arm64",
+      "size": 161435672,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-engine-14.0.13-linux-arm64",
+      "digest": "sha256:258bde8105a0d9b33a40f82ee13050618016de73eb0799566a4152b9ab0a1c04"
+     },
+     {
+      "name": "ps5upload-engine-14.0.13-linux-x64",
+      "size": 168044040,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-engine-14.0.13-linux-x64",
+      "digest": "sha256:935577a84393c367263b18c292cb7c37c4e74955bb19bd8aec131f356353f800"
+     },
+     {
+      "name": "ps5upload-engine-14.0.13-macos-arm64",
+      "size": 150993456,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-engine-14.0.13-macos-arm64",
+      "digest": "sha256:46d7a44be8bd3ec47f6515145accf5ee94a11992807a9ca328ed449d12306e85"
+     },
+     {
+      "name": "ps5upload-engine-14.0.13-macos-x64",
+      "size": 159125632,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-engine-14.0.13-macos-x64",
+      "digest": "sha256:ef4c93201226ddb8ecbbb3fd9ce638b2ee8fa74b0297da92dd031c39b3b73fbb"
+     },
+     {
+      "name": "ps5upload-engine-14.0.13-windows-arm64.exe",
+      "size": 134536704,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-engine-14.0.13-windows-arm64.exe",
+      "digest": "sha256:98de31508c0d80a1d1e5028ec3751b3f21ab102052af1ca643aec3f9d1bad15f"
+     },
+     {
+      "name": "ps5upload-engine-14.0.13-windows-x64.exe",
+      "size": 151207424,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-engine-14.0.13-windows-x64.exe",
+      "digest": "sha256:6ba46585e8e3733a76bc736de31d146538ab7a34e2db0977a0450319d802b087"
+     },
+     {
+      "name": "PS5Upload-Play-FAKE99261-14.0.13.zip",
+      "size": 19923292,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-FAKE99261-14.0.13.zip",
+      "digest": "sha256:2dce1ea6ff6c2c85bb19739e503c466302a38d3e36a5af8b0907f2548e577da9"
+     },
+     {
+      "name": "PS5Upload-Play-PS5-FAKE99261-14.0.13.pkg",
+      "size": 57531262,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/PS5Upload-Play-PS5-FAKE99261-14.0.13.pkg",
+      "digest": "sha256:21072b3cbc22bef418881868d2efefae0121a805f9bbaf17592da458cfded8a4"
+     },
+     {
+      "name": "ps5upload-unrar-14.0.13-linux-arm64",
+      "size": 919304,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-unrar-14.0.13-linux-arm64",
+      "digest": "sha256:b825bd62908dcf004b07f7770c18a913441b4642fc41635f7332fc53772938f5"
+     },
+     {
+      "name": "ps5upload-unrar-14.0.13-linux-x64",
+      "size": 999792,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-unrar-14.0.13-linux-x64",
+      "digest": "sha256:2c1be38c30b81b4a3eb1ac3c87c095915dc896277f3d8afb03a93c723976b000"
+     },
+     {
+      "name": "ps5upload-unrar-14.0.13-macos-arm64",
+      "size": 858800,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-unrar-14.0.13-macos-arm64",
+      "digest": "sha256:33285527fc250d435d8aa83e3a0b674eaf936e2671ff541460598c4de329a2a8"
+     },
+     {
+      "name": "ps5upload-unrar-14.0.13-macos-x64",
+      "size": 869456,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-unrar-14.0.13-macos-x64",
+      "digest": "sha256:60ac57fbc5ff470ba5187ea1d9c90e0d4f94cfb5848de449afbe807a5205ce4c"
+     },
+     {
+      "name": "ps5upload-unrar-14.0.13-windows-arm64.exe",
+      "size": 602624,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-unrar-14.0.13-windows-arm64.exe",
+      "digest": "sha256:3af4ebc140b42ca0cf7f06bc9a54d8b05cc76cff9e11af3749a8875aa97b5251"
+     },
+     {
+      "name": "ps5upload-unrar-14.0.13-windows-x64.exe",
+      "size": 656384,
+      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.13/ps5upload-unrar-14.0.13-windows-x64.exe",
+      "digest": "sha256:fa0d2d9816c130b030e028edd0c190c01dea519de880127e60b59bf919a5ad38"
+     }
+    ]
+   },
    {
     "tag_name": "v14.0.12",
     "name": "v14.0.12",
@@ -16357,232 +16595,6 @@
       "size": 647168,
       "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.51/ps5upload-unrar-13.1.51-windows-x64.exe",
       "digest": "sha256:e63aa5e2908804fa7b200ea5ed713c2ae073fcac93437ea281dbcae43b98ed36"
-     }
-    ]
-   },
-   {
-    "tag_name": "v13.1.50",
-    "name": "v13.1.50",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-12-21T00:53:06Z",
-    "html_url": "https://github.com/phantomptr/ps5upload/releases/tag/v13.1.50",
-    "assets": [
-     {
-      "name": "altstore.json",
-      "size": 5811,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/altstore.json",
-      "digest": "sha256:6032054800ac57437318593dd2d5ffad1768525aa37fe03157b1e7af9237b136"
-     },
-     {
-      "name": "latest.json",
-      "size": 3913,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/latest.json",
-      "digest": "sha256:b7e13a4b4060f1850b3e19ae19334986a6aa86388dde68e2254c67d2c6edc356"
-     },
-     {
-      "name": "LICENSE",
-      "size": 35149,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/LICENSE",
-      "digest": "sha256:3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
-     },
-     {
-      "name": "PS5Upload-13.1.50-android-armv7.apk",
-      "size": 122130356,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-android-armv7.apk",
-      "digest": "sha256:784c8f025e71bee22a1c2b7c0f7638bb16c3b37bdada3ebcbdef423463e10ba6"
-     },
-     {
-      "name": "PS5Upload-13.1.50-android.apk",
-      "size": 141434802,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-android.apk",
-      "digest": "sha256:87e005e77ea45625a75e924048e315fda4cc6adbfae0bc6084d1e3a0c7d04911"
-     },
-     {
-      "name": "PS5Upload-13.1.50-ios-unsigned.ipa",
-      "size": 76755220,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-ios-unsigned.ipa",
-      "digest": "sha256:1ccf25e8902beaebd524521d65762315bb96abcba293491792850c1ed9cc46a0"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-arm64.AppImage",
-      "size": 240835080,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-arm64.AppImage",
-      "digest": "sha256:bbe6af312d007264a0b1ed61a0b4b21d253e00142888c1dac2023ecbba76e4e8"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-arm64.deb",
-      "size": 95340464,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-arm64.deb",
-      "digest": "sha256:6db8cbc84978b5f6b554ea78d588475801f51700369a399947c9df017ca69dbb"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-arm64.rpm",
-      "size": 95347303,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-arm64.rpm",
-      "digest": "sha256:b306c7112f976b6fab8cb9d414d664b59ee81d8c3bf488cc9e0bdc0f190011b3"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-arm64.zip",
-      "size": 239944870,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-arm64.zip",
-      "digest": "sha256:f59bc8e2b1e2d6a58ab5e2b2c901f1a24c4060ba3ce5e1c65bee671bfeac4257"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-x64.AppImage",
-      "size": 247773688,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-x64.AppImage",
-      "digest": "sha256:18e22b87ec3fe01c4044d6cb71010cafda259b7a8bf3b5884f09bcda6c146e83"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-x64.deb",
-      "size": 93196724,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-x64.deb",
-      "digest": "sha256:91ca8f3bdc7d926ce49a1c2cd0665a5f8d9a09fb20f5879e19e1f0e8feb3b456"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-x64.rpm",
-      "size": 93197654,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-x64.rpm",
-      "digest": "sha256:319fa88ff69d477b8b89fe70088212e106f4415dede128058406e8b6ea87cab8"
-     },
-     {
-      "name": "PS5Upload-13.1.50-linux-x64.zip",
-      "size": 246811961,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-linux-x64.zip",
-      "digest": "sha256:992351570aef0f8b490bb8d66b9adc3ddf8d8e79b1af28abc91491a6020f358c"
-     },
-     {
-      "name": "PS5Upload-13.1.50-mac-arm64.dmg",
-      "size": 95354798,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-mac-arm64.dmg",
-      "digest": "sha256:41ddae62cb6d7a9a47859a769b34828f50dd4fcab7b52182b74bbab08cfeb743"
-     },
-     {
-      "name": "PS5Upload-13.1.50-mac-x64.dmg",
-      "size": 98615518,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-mac-x64.dmg",
-      "digest": "sha256:dd096c352d29304a427e8dd232ad7dca12706eabf02ed038500cdd291863fc51"
-     },
-     {
-      "name": "PS5Upload-13.1.50-win-arm64-setup.exe",
-      "size": 66788331,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-win-arm64-setup.exe",
-      "digest": "sha256:ed4daa48eb09a7d4fbd54b115ba8355a6babc12bdc3fd78c9b6caabe4267cb54"
-     },
-     {
-      "name": "PS5Upload-13.1.50-win-arm64.zip",
-      "size": 85269803,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-win-arm64.zip",
-      "digest": "sha256:dde30451175ba1fb9b0f62a1fc64f9a3fec9a18e2305dc0a4aabb7a78be899b1"
-     },
-     {
-      "name": "PS5Upload-13.1.50-win-x64-setup.exe",
-      "size": 70783960,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-win-x64-setup.exe",
-      "digest": "sha256:f4dd8cd6ad0bbb341e4d7bc1b683b0aed22a7556993a4523f671ce68843392e0"
-     },
-     {
-      "name": "PS5Upload-13.1.50-win-x64.zip",
-      "size": 88489924,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-13.1.50-win-x64.zip",
-      "digest": "sha256:087072400fb45b37345c189549f6cd49b42d21da06d6ff1414cdbdec41607c5a"
-     },
-     {
-      "name": "ps5upload-13.1.50.elf",
-      "size": 12531776,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-13.1.50.elf",
-      "digest": "sha256:78a1f2aa371847b0dd8eaabe66ef2d8d088a579e24201dd3558696db290ece9c"
-     },
-     {
-      "name": "ps5upload-engine-13.1.50-linux-arm64",
-      "size": 156535776,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-engine-13.1.50-linux-arm64",
-      "digest": "sha256:fbe86cc7b3f7156100760f3479a732fe45d070701b43118ae73d298b65372333"
-     },
-     {
-      "name": "ps5upload-engine-13.1.50-linux-x64",
-      "size": 163113640,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-engine-13.1.50-linux-x64",
-      "digest": "sha256:1fde6dcaf25fbd4731bc365a925b79371a70a360f16863fd7f7e0fb52a84c77d"
-     },
-     {
-      "name": "ps5upload-engine-13.1.50-macos-arm64",
-      "size": 147351504,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-engine-13.1.50-macos-arm64",
-      "digest": "sha256:04ef12ec118ecb74e193901de39c7db3319b61172b9e2c6e76dfa231bdd706eb"
-     },
-     {
-      "name": "ps5upload-engine-13.1.50-macos-x64",
-      "size": 153951360,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-engine-13.1.50-macos-x64",
-      "digest": "sha256:459064effb377350328f505d9c8f235fec40de436424a5d47be1b7ab5a159cfd"
-     },
-     {
-      "name": "ps5upload-engine-13.1.50-windows-arm64.exe",
-      "size": 130888704,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-engine-13.1.50-windows-arm64.exe",
-      "digest": "sha256:73c334f0700db4cbc56df52a57c967b95f99a8ab2280552c95b68d953e073667"
-     },
-     {
-      "name": "ps5upload-engine-13.1.50-windows-x64.exe",
-      "size": 146922496,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-engine-13.1.50-windows-x64.exe",
-      "digest": "sha256:e6e4f07ce1c537d37436f1d3b5a9094abec59373146fcb2bdd50397b1ebb3e80"
-     },
-     {
-      "name": "PS5Upload-Play-FAKE99261-13.1.50.zip",
-      "size": 19923132,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-Play-FAKE99261-13.1.50.zip",
-      "digest": "sha256:2b64a7fb27a00b5f63f0c2a50d14405f65130f63fb5efa335828e613efd1382f"
-     },
-     {
-      "name": "PS5Upload-Play-PS4-FAKE99262-13.1.50.pkg",
-      "size": 36700160,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-Play-PS4-FAKE99262-13.1.50.pkg",
-      "digest": "sha256:dd81242abe45549c1d81c019d50b5dd831c71317ea2d5f6a558f82164af1441a"
-     },
-     {
-      "name": "PS5Upload-Play-PS5-FAKE99261-13.1.50.pkg",
-      "size": 57531262,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/PS5Upload-Play-PS5-FAKE99261-13.1.50.pkg",
-      "digest": "sha256:ef61a99ba3eeb147d76cb6198723ac7e029635379436739b667ce3486620bd81"
-     },
-     {
-      "name": "ps5upload-unrar-13.1.50-linux-arm64",
-      "size": 919408,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-unrar-13.1.50-linux-arm64",
-      "digest": "sha256:c629f132442210512afe8fbd90e896d11e3ae99a7a9a2a7995935c3c19396ef5"
-     },
-     {
-      "name": "ps5upload-unrar-13.1.50-linux-x64",
-      "size": 1000024,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-unrar-13.1.50-linux-x64",
-      "digest": "sha256:e18020f6983fb7ceb47ae6150da80870418ac64c91fcfd5a28222f664caa7c09"
-     },
-     {
-      "name": "ps5upload-unrar-13.1.50-macos-arm64",
-      "size": 863728,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-unrar-13.1.50-macos-arm64",
-      "digest": "sha256:a8070b77d2f31c0730953b28117536394904320e7babcf077c1a5c1a438da4b7"
-     },
-     {
-      "name": "ps5upload-unrar-13.1.50-macos-x64",
-      "size": 868992,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-unrar-13.1.50-macos-x64",
-      "digest": "sha256:02d9b7fd50b346a02c05707c15d97c9de6b2721d061689dae224cfed677e15cf"
-     },
-     {
-      "name": "ps5upload-unrar-13.1.50-windows-arm64.exe",
-      "size": 603136,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-unrar-13.1.50-windows-arm64.exe",
-      "digest": "sha256:1903bb003f30a4248b437e1c3e3eee0e90a15eed70fa18acfafe08e1b0906be3"
-     },
-     {
-      "name": "ps5upload-unrar-13.1.50-windows-x64.exe",
-      "size": 647168,
-      "browser_download_url": "https://github.com/phantomptr/ps5upload/releases/download/v13.1.50/ps5upload-unrar-13.1.50-windows-x64.exe",
-      "digest": "sha256:58d28bb4379c7cda426a47075bf9d01a1d73db8d2c3d05b2fb5fe605530359fc"
      }
     ]
    }
