@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T22:42:41+00:00",
+ "generatedAt": "2027-01-02T03:26:29+00:00",
  "repos": {
   "alex-free/wolf4sdl-ps5": [
    {
@@ -3163,6 +3163,38 @@
   ],
   "earthonion/garlic-savemgr": [
    {
+    "tag_name": "v2.0.24",
+    "name": "Garlic SaveMgr 2.0.24",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-02T01:14:46Z",
+    "html_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.24",
+    "assets": [
+     {
+      "name": "garlic-savemgr.elf",
+      "size": 3131664,
+      "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.24/garlic-savemgr.elf",
+      "digest": "sha256:6a181249d904797ace50d6dc28d01043637118f670309bdaf086242ef8c09b39"
+     }
+    ]
+   },
+   {
+    "tag_name": "v2.0.23",
+    "name": "Garlic SaveMgr 2.0.23",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-01T23:49:36Z",
+    "html_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.23",
+    "assets": [
+     {
+      "name": "garlic-savemgr.elf",
+      "size": 3129696,
+      "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.23/garlic-savemgr.elf",
+      "digest": "sha256:1015dfaa4eaabe07c0fff935b3f2e2423a2574cc86235e54a3c9d32374b52805"
+     }
+    ]
+   },
+   {
     "tag_name": "v2.0.22",
     "name": "Garlic SaveMgr 2.0.22",
     "draft": false,
@@ -3465,38 +3497,6 @@
       "size": 1885080,
       "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8-sdk050/garlic-savemgr.elf",
       "digest": "sha256:17019fda76c51bcd149adee92b6641d82aa4d27b039e03b90093e2d7d38bf5e4"
-     }
-    ]
-   },
-   {
-    "tag_name": "v2.0.8",
-    "name": "Garlic SaveMgr v2.0.8",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-12-19T12:36:54Z",
-    "html_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.8",
-    "assets": [
-     {
-      "name": "garlic-savemgr.elf",
-      "size": 1885080,
-      "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.8/garlic-savemgr.elf",
-      "digest": "sha256:136da378b5660e8c5a5a6702e45234adb386a88827a6911c43d77bdc5e981ded"
-     }
-    ]
-   },
-   {
-    "tag_name": "v2.0.6",
-    "name": "Garlic SaveMgr v2.0.6",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-12-17T13:38:19Z",
-    "html_url": "https://github.com/earthonion/garlic-savemgr/releases/tag/v2.0.6",
-    "assets": [
-     {
-      "name": "garlic-savemgr.elf",
-      "size": 1867392,
-      "browser_download_url": "https://github.com/earthonion/garlic-savemgr/releases/download/v2.0.6/garlic-savemgr.elf",
-      "digest": "sha256:1b1ecbace7762c0e5b11ff0b9bd6160c13bb62cea2dd2962c40d25d35fe8b647"
      }
     ]
    }
@@ -12011,6 +12011,40 @@
   "ntfargo/Relapse-Exploit": [],
   "pegasus-ps5/pegasus-dl": [
    {
+    "tag_name": "native-v2.0.13",
+    "name": "Pegasus DL+ 2.0.13",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2027-01-02T01:12:37Z",
+    "html_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/native-v2.0.13",
+    "assets": [
+     {
+      "name": "native-release.json",
+      "size": 505,
+      "browser_download_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/native-release.json",
+      "digest": "sha256:e5e71a50172102ac5394faf211ae26204d95ef1d8dce6567c2ae7726369e09af"
+     },
+     {
+      "name": "native-release.sig",
+      "size": 128,
+      "browser_download_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/native-release.sig",
+      "digest": "sha256:c70a9ec392c6df89fd6a715b80bc570571fe03e42db84a26a2466af81515142b"
+     },
+     {
+      "name": "PPSA99998.ffpfsc",
+      "size": 48234496,
+      "browser_download_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/PPSA99998.ffpfsc",
+      "digest": "sha256:10d77e1a7ab460560489d4ff655720d4613ef0d8a56c95aa9275d5910b87367f"
+     },
+     {
+      "name": "SHA256SUMS",
+      "size": 254,
+      "browser_download_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/native-v2.0.13/SHA256SUMS",
+      "digest": "sha256:3c5b82749a253777a7489ca9e9f2a465d5e89e0250aaa9fee44b4e40ab77e633"
+     }
+    ]
+   },
+   {
     "tag_name": "native-v2.0.12",
     "name": "Pegasus DL+ 2.0.12",
     "draft": false,
@@ -12581,22 +12615,6 @@
       "size": 20496520,
       "browser_download_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/v1.9.0/pegasus_dl.elf",
       "digest": "sha256:6336c626f0fbdef1272cc5d4e0239d7b44bf40f8106679083cf50d4c8e02389b"
-     }
-    ]
-   },
-   {
-    "tag_name": "v1.8.0",
-    "name": "Pegasus DL 1.8.0",
-    "draft": false,
-    "prerelease": false,
-    "published_at": "2026-09-09T14:47:57Z",
-    "html_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/tag/v1.8.0",
-    "assets": [
-     {
-      "name": "pegasus_dl.elf",
-      "size": 20411008,
-      "browser_download_url": "https://github.com/pegasus-ps5/pegasus-dl/releases/download/v1.8.0/pegasus_dl.elf",
-      "digest": "sha256:3665fa275a185e597ef364379a7f7ad5a9d58f30fda2af6bd04e43299ff2e669"
      }
     ]
    }
